@@ -1,132 +1,132 @@
 price_data_as_of,ticker,etf_name,competition_category,cluster,target_weight,selected,one_month_return,three_month_return,six_month_return,above_20d_ma,above_60d_ma,drawdown_from_60d_high,relative_rank,momentum_score,decision,opportunity,data_source
-2026-11-30,A227540,TIGER 200 헬스케어,국내주식_섹터,Core Equity Beta,0,N,12.68%,1.39%,0.54%,Y,Y,0.00%,6/129,98.8,Add,매수/확대 후보,Yahoo Finance chart API
-2026-11-30,A453810,KODEX 인도Nifty50,해외주식_지수,Core Equity Beta,0,N,14.25%,5.24%,-1.98%,Y,Y,-1.98%,1/129,89.5,Add,매수/확대 후보,Yahoo Finance chart API
-2026-11-30,A200250,KIWOOM 인도Nifty50(합성),해외주식_지수,Core Equity Beta,0,N,13.69%,5.01%,-2.06%,Y,Y,-1.97%,2/129,89.3,Add,매수/확대 후보,Yahoo Finance chart API
-2026-11-30,A453870,TIGER 인도니프티50,해외주식_지수,Core Equity Beta,0,N,14.39%,4.63%,-3.01%,Y,Y,-2.19%,3/129,89.0,Add,매수/확대 후보,Yahoo Finance chart API
-2026-11-30,A453630,KODEX 미국S&P500필수소비재,해외주식_섹터,Core Equity Beta,0,N,5.47%,3.58%,-1.10%,Y,Y,-1.25%,4/129,88.8,Add,매수/확대 후보,Yahoo Finance chart API
-2026-11-30,A452360,SOL 미국배당다우존스(H),해외주식_섹터,Satellite Equity,0,N,-0.68%,1.24%,7.76%,Y,Y,-2.01%,7/129,84.6,Add,매수/확대 후보,Yahoo Finance chart API
-2026-11-30,A460660,RISE 미국S&P배당킹,해외주식_섹터,Satellite Equity,0,N,2.72%,-1.91%,2.20%,Y,Y,-1.11%,10/129,83.9,Add,매수/확대 후보,Yahoo Finance chart API
-2026-11-30,A429000,TIGER 미국S&P500배당귀족,해외주식_섹터,Core Equity Beta,0,N,2.33%,-0.84%,-0.51%,Y,Y,-2.29%,8/129,73.9,Hold,보유 유지,Yahoo Finance chart API
-2026-11-30,A453660,KODEX 미국S&P500경기소비재,해외주식_섹터,Core Equity Beta,0,N,3.37%,-1.52%,-10.89%,Y,Y,-2.39%,9/129,73.6,Hold,보유 유지,Yahoo Finance chart API
-2026-11-30,A352560,KODEX 미국부동산리츠(H),해외주식_섹터,Satellite Equity,0,N,2.05%,-2.99%,-2.83%,Y,Y,-1.89%,15/129,72.2,Hold,보유 유지,Yahoo Finance chart API
-2026-11-30,A463640,KODEX 미국S&P500유틸리티,해외주식_섹터,AI Power Infrastructure,0,N,2.15%,-3.42%,-14.14%,Y,Y,-0.95%,16/129,72.0,Hold,보유 유지,Yahoo Finance chart API
-2026-11-30,A182480,TIGER 미국MSCI리츠(합성 H),해외주식_섹터,Satellite Equity,0,N,1.63%,-4.74%,-3.01%,Y,Y,-1.62%,18/129,71.5,Hold,보유 유지,Yahoo Finance chart API
-2026-11-30,A185680,KODEX 미국S&P바이오(합성),해외주식_섹터,Satellite Equity,0,N,1.37%,-9.17%,5.94%,Y,Y,-6.09%,46/129,70.6,Hold,보유 유지,Yahoo Finance chart API
-2026-11-30,A453640,KODEX 미국S&P500헬스케어,해외주식_섹터,Core Equity Beta,0,N,-1.10%,2.11%,10.01%,N,Y,-4.92%,5/129,69.7,Hold,보유 유지,Yahoo Finance chart API
-2026-11-30,A445290,KODEX 로봇액티브,국내주식_섹터,Satellite Equity,0,N,10.22%,-8.94%,-32.63%,Y,Y,-12.33%,42/129,55.4,Watch,관찰 후보,Yahoo Finance chart API
-2026-11-30,A139290,TIGER 200 경기소비재,국내주식_섹터,Core Equity Beta,0,N,12.31%,-9.00%,-32.22%,Y,Y,-9.65%,44/129,54.9,Watch,관찰 후보,Yahoo Finance chart API
-2026-11-30,A453650,KODEX 미국S&P500금융,해외주식_섹터,Core Equity Beta,0,N,0.51%,-5.68%,-1.72%,N,Y,-4.22%,27/129,54.0,Watch,관찰 후보,Yahoo Finance chart API
-2026-11-30,A195920,TIGER 일본TOPIX(합성 H),해외주식_지수,Core Equity Beta,0,N,-1.23%,-4.90%,0.31%,Y,N,-6.10%,21/129,51.9,Watch,관찰 후보,Yahoo Finance chart API
-2026-11-30,A493420,SOL 미국배당다우존스TR,해외주식_섹터,Satellite Equity,0,N,-1.47%,-2.20%,-3.86%,N,Y,-2.65%,11/129,48.7,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A446720,SOL 미국배당다우존스,해외주식_섹터,Satellite Equity,0,N,-1.47%,-2.49%,-4.20%,N,Y,-2.94%,13/129,48.2,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A463690,KODEX 미국S&P500커뮤니케이션,해외주식_섹터,Core Equity Beta,0,N,7.12%,-7.51%,-17.23%,Y,N,-8.15%,28/129,48.2,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A488500,TIGER 미국S&P500동일가중,해외주식_지수,Core Equity Beta,0,N,-0.57%,-5.29%,-6.27%,N,Y,-2.85%,25/129,45.4,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A402970,ACE 미국배당다우존스,해외주식_섹터,Satellite Equity,0,N,-1.49%,-2.28%,-3.91%,N,Y,-3.03%,12/129,43.5,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A458730,TIGER 미국배당다우존스,해외주식_섹터,Satellite Equity,0,N,-1.52%,-2.61%,-4.20%,N,Y,-3.08%,14/129,43.1,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A227560,TIGER 200 생활소비재,국내주식_섹터,Core Equity Beta,0,N,0.90%,-11.74%,-9.12%,Y,N,-10.50%,58/129,41.1,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A168580,ACE 중국본토CSI300,해외주식_지수,Core Equity Beta,0,N,2.45%,-12.23%,-23.00%,Y,N,-11.98%,62/129,40.2,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A195930,TIGER 유로스탁스50(합성 H),해외주식_지수,Core Equity Beta,0,N,-0.22%,-5.54%,1.12%,N,N,-4.66%,26/129,40.2,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A192090,TIGER 차이나CSI300,해외주식_지수,Core Equity Beta,0,N,2.99%,-12.87%,-24.21%,Y,N,-12.17%,66/129,39.3,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A283580,KODEX 차이나CSI300,해외주식_지수,Core Equity Beta,0,N,2.21%,-14.30%,-24.86%,Y,N,-13.11%,73/129,37.6,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A280930,KODEX 미국러셀2000(H),해외주식_지수,Core Equity Beta,0,N,-3.42%,-8.54%,-6.81%,Y,N,-7.56%,38/129,37.4,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A232080,TIGER 코스닥150,국내주식_지수,Core Equity Beta,0,N,4.00%,-14.68%,-36.61%,Y,N,-21.82%,74/129,37.4,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A229200,KODEX 코스닥150,국내주식_지수,Core Equity Beta,0,N,3.86%,-14.69%,-36.45%,Y,N,-21.96%,75/129,37.2,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A462010,TIGER 2차전지소재Fn,국내주식_섹터,Satellite Equity,0,N,3.02%,-16.14%,-40.29%,Y,N,-20.52%,77/129,36.7,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A256440,ACE 인도네시아MSCI(합성),해외주식_지수,Core Equity Beta,0,N,9.65%,-17.45%,-23.98%,Y,N,-16.51%,82/129,35.5,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A414780,TIGER 차이나과창판STAR50(합성),해외주식_지수,Core Equity Beta,0,N,20.16%,-18.99%,-31.25%,Y,N,-17.92%,83/129,35.3,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A091180,KODEX 자동차,국내주식_섹터,Satellite Equity,0,N,1.99%,-19.13%,-42.26%,Y,N,-18.55%,84/129,35.0,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A449180,KODEX 미국S&P500(H),해외주식_지수,Core Equity Beta,0,N,-3.99%,-4.74%,-3.02%,N,N,-6.32%,19/129,31.4,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A448290,TIGER 미국S&P500TR(H),해외주식_지수,Core Equity Beta,0,N,-3.99%,-4.83%,-3.25%,N,N,-6.30%,20/129,31.1,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A238720,ACE 일본Nikkei225(H),해외주식_지수,Core Equity Beta,0,N,-4.81%,-8.84%,-6.82%,Y,N,-15.17%,41/129,31.1,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A101280,KODEX 일본TOPIX100,해외주식_지수,Core Equity Beta,0,N,-3.00%,-8.96%,-10.51%,Y,N,-10.16%,43/129,30.7,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A379790,RISE 유로스탁스50(H),해외주식_지수,Core Equity Beta,0,N,-0.24%,-4.94%,-0.15%,N,N,-5.15%,22/129,30.7,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A219480,KODEX 미국S&P500선물(H),해외주식_지수,Core Equity Beta,0,N,-4.20%,-4.94%,-3.17%,N,N,-6.33%,23/129,30.4,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A143850,TIGER 미국S&P500선물(H),해외주식_지수,Core Equity Beta,0,N,-4.12%,-5.15%,-3.92%,N,N,-6.32%,24/129,30.2,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A195970,PLUS 선진국MSCI(합성 H),해외주식_지수,Core Equity Beta,0,N,-3.31%,-7.57%,-4.19%,N,N,-7.32%,29/129,29.0,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A105010,TIGER 라틴35,해외주식_지수,Core Equity Beta,0,N,-4.06%,-11.12%,-20.98%,Y,N,-17.83%,52/129,28.5,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A457480,ACE 테슬라밸류체인액티브,해외주식_섹터,Satellite Equity,0,N,-4.35%,-11.73%,-33.91%,Y,N,-13.20%,57/129,27.4,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A195980,PLUS 신흥국MSCI(합성 H),해외주식_지수,Core Equity Beta,0,N,-3.80%,-11.76%,-12.82%,Y,N,-14.41%,59/129,26.9,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A241180,TIGER 일본니케이225,해외주식_지수,Core Equity Beta,0,N,-6.20%,-11.85%,-18.15%,Y,N,-16.58%,60/129,26.7,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A245340,TIGER 미국다우존스30,해외주식_지수,Core Equity Beta,0,N,-3.15%,-8.82%,-10.87%,N,N,-6.95%,40/129,26.5,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A218420,KODEX 미국S&P500에너지(합성),해외주식_섹터,Core Equity Beta,0,N,-11.64%,-4.69%,-4.05%,N,N,-12.39%,17/129,26.2,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A463250,TIGER K방산&우주,국내주식_섹터,Korea Cyclical Alpha,0,N,1.27%,-35.60%,-48.69%,Y,N,-33.57%,123/129,25.9,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A291130,ACE 멕시코MSCI(합성),해외주식_지수,Core Equity Beta,0,N,-1.50%,-9.16%,-17.12%,N,N,-6.24%,45/129,25.3,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A139270,TIGER 200 금융,국내주식_섹터,Core Equity Beta,0,N,-2.55%,-13.05%,-12.33%,Y,N,-16.77%,68/129,24.8,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A250730,RISE 차이나HSCEI(H),해외주식_지수,Core Equity Beta,0,N,-1.51%,-7.65%,-8.06%,N,N,-9.07%,30/129,23.2,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A189400,PLUS 글로벌MSCI(합성 H),해외주식_지수,Core Equity Beta,0,N,-5.20%,-7.75%,-6.09%,N,N,-8.19%,31/129,23.0,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A200030,KODEX 미국S&P500산업재(합성),해외주식_섹터,Korea Cyclical Alpha,0,N,-2.10%,-11.57%,-15.47%,N,N,-6.47%,55/129,22.9,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A161510,PLUS 고배당주,국내주식_섹터,Satellite Equity,0,N,-3.15%,-14.95%,-18.99%,Y,N,-15.97%,76/129,22.9,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A174350,TIGER 로우볼,국내주식_섹터,Satellite Equity,0,N,-2.27%,-8.10%,-4.92%,N,N,-9.38%,32/129,22.7,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A379780,RISE 미국S&P500,해외주식_지수,Core Equity Beta,0,N,-4.54%,-8.24%,-13.66%,N,N,-8.18%,33/129,22.5,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A360750,TIGER 미국S&P500,해외주식_지수,Core Equity Beta,13,Y,-4.44%,-8.27%,-13.69%,N,N,-8.18%,34/129,22.3,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A305720,KODEX 2차전지산업,국내주식_섹터,Satellite Equity,0,N,-5.70%,-16.32%,-33.52%,Y,N,-20.77%,79/129,22.2,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A360200,ACE 미국S&P500,해외주식_지수,Core Equity Beta,0,N,-4.49%,-8.27%,-13.68%,N,N,-8.24%,35/129,22.0,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A305540,TIGER 2차전지테마,국내주식_섹터,Satellite Equity,0,N,-7.63%,-17.20%,-32.42%,Y,N,-22.81%,80/129,22.0,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A448300,TIGER 미국나스닥100TR(H),해외주식_지수,Core Equity Beta,0,N,-6.35%,-8.27%,-10.66%,N,N,-13.48%,36/129,21.8,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A304940,KODEX 미국나스닥100선물(H),해외주식_지수,Core Equity Beta,0,N,-6.50%,-8.41%,-10.71%,N,N,-13.40%,37/129,21.6,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A379800,KODEX 미국S&P500,해외주식_지수,Core Equity Beta,0,N,-4.49%,-8.55%,-14.18%,N,N,-8.46%,39/129,21.1,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A139250,TIGER 200 에너지화학,국내주식_섹터,Core Equity Beta,0,N,-5.49%,-20.87%,-32.81%,Y,N,-27.38%,86/129,20.6,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A455850,SOL AI반도체소부장,국내주식_섹터,AI & Semiconductors,0,N,-10.44%,-22.71%,-39.60%,Y,N,-40.70%,89/129,19.9,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A102780,KODEX 삼성그룹,국내주식_섹터,Satellite Equity,0,N,-12.75%,-22.80%,-30.96%,Y,N,-23.98%,90/129,19.6,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A328370,PLUS 코스피TR,국내주식_지수,Core Equity Beta,0,N,-7.40%,-23.08%,-35.62%,Y,N,-25.03%,91/129,19.4,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A251350,KODEX 선진국MSCI World,해외주식_지수,Core Equity Beta,0,N,-4.18%,-9.56%,-14.20%,N,N,-8.70%,47/129,19.2,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A278540,KODEX MSCI Korea TR,국내주식_지수,Core Equity Beta,0,N,-9.19%,-23.51%,-35.99%,Y,N,-26.57%,92/129,19.2,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A465580,ACE 미국빅테크TOP7 Plus,해외주식_섹터,Satellite Equity,0,N,-4.25%,-9.61%,-16.33%,N,N,-13.03%,48/129,19.0,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A315930,KODEX Top5PlusTR,국내주식_섹터,Satellite Equity,0,N,-7.28%,-23.54%,-36.99%,Y,N,-24.92%,93/129,18.9,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A245350,TIGER 유로스탁스배당30,해외주식_섹터,Satellite Equity,0,N,-0.03%,-9.65%,-13.00%,N,N,-9.33%,49/129,18.8,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A227550,TIGER 200 산업재,국내주식_섹터,Korea Cyclical Alpha,0,N,-0.21%,-23.76%,-34.06%,Y,N,-22.79%,94/129,18.7,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A499150,SOL 미국S&P500엔화노출(H),해외주식_지수,Core Equity Beta,0,N,-6.01%,-10.08%,-14.93%,N,N,-10.20%,50/129,18.5,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A381170,TIGER 미국테크TOP10 INDXX,해외주식_섹터,Satellite Equity,0,N,-6.54%,-10.85%,-20.78%,N,N,-15.07%,51/129,18.3,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A226490,KODEX 코스피,국내주식_지수,Core Equity Beta,0,N,-8.76%,-23.89%,-36.57%,Y,N,-25.80%,97/129,18.0,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A133690,TIGER 미국나스닥100,해외주식_지수,AI & Semiconductors,12,Y,-6.81%,-11.54%,-20.36%,N,N,-14.43%,53/129,17.8,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A302450,RISE 코스피,국내주식_지수,Core Equity Beta,0,N,-8.88%,-23.98%,-36.33%,Y,N,-25.82%,98/129,17.8,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A367380,ACE 미국나스닥100,해외주식_지수,Core Equity Beta,0,N,-6.82%,-11.54%,-20.36%,N,N,-14.40%,54/129,17.6,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A379810,KODEX 미국나스닥100,해외주식_지수,Core Equity Beta,0,N,-6.83%,-11.66%,-20.56%,N,N,-14.52%,56/129,17.1,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A277630,TIGER 코스피,국내주식_지수,Core Equity Beta,0,N,-8.79%,-24.23%,-36.75%,Y,N,-26.11%,101/129,17.1,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A294400,KIWOOM 200TR,국내주식_지수,Core Equity Beta,0,N,-9.93%,-24.99%,-37.09%,Y,N,-27.62%,103/129,16.6,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A156080,KODEX MSCI Korea,국내주식_지수,Core Equity Beta,0,N,-11.08%,-25.02%,-37.39%,Y,N,-28.55%,104/129,16.4,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A361580,RISE 200TR,국내주식_지수,Core Equity Beta,0,N,-10.09%,-25.03%,-37.28%,Y,N,-27.66%,105/129,16.1,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A494410,PLUS 미국S&P500성장주,해외주식_섹터,Core Equity Beta,0,N,-7.27%,-12.18%,-18.80%,N,N,-14.35%,61/129,15.9,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A295040,SOL 200TR,국내주식_지수,Core Equity Beta,0,N,-10.14%,-25.03%,-37.10%,Y,N,-27.60%,106/129,15.9,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A278530,KODEX 200TR,국내주식_지수,Core Equity Beta,0,N,-10.16%,-25.09%,-37.17%,Y,N,-27.69%,107/129,15.7,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A245360,TIGER 차이나HSCEI,해외주식_지수,Core Equity Beta,0,N,-2.04%,-12.28%,-18.68%,N,N,-11.42%,63/129,15.5,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A069500,KODEX 200,국내주식_지수,Core Equity Beta,10,Y,-10.06%,-25.17%,-37.47%,Y,N,-27.82%,108/129,15.4,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A091170,KODEX 은행,국내주식_섹터,Satellite Equity,0,N,-1.46%,-12.36%,-5.29%,N,N,-17.68%,64/129,15.2,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A325010,KODEX 성장주,국내주식_섹터,Satellite Equity,0,N,-8.34%,-25.20%,-38.79%,Y,N,-27.26%,109/129,15.2,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A148020,RISE 200,국내주식_지수,Core Equity Beta,0,N,-9.96%,-25.42%,-37.68%,Y,N,-28.02%,110/129,15.0,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A227570,TIGER 우량가치,국내주식_섹터,Satellite Equity,0,N,-3.18%,-12.37%,-17.01%,N,N,-13.87%,65/129,15.0,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A102110,TIGER 200,국내주식_지수,Core Equity Beta,0,N,-10.08%,-25.49%,-37.57%,Y,N,-28.10%,111/129,14.7,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A152100,PLUS 200,국내주식_지수,Core Equity Beta,0,N,-10.07%,-25.59%,-37.64%,Y,N,-28.16%,112/129,14.5,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A466940,TIGER 은행고배당플러스TOP10,국내주식_섹터,Satellite Equity,0,N,-1.92%,-12.98%,-8.33%,N,N,-17.56%,67/129,14.5,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A363580,KODEX 200IT TR,국내주식_섹터,Core Equity Beta,0,N,-13.11%,-26.29%,-39.83%,Y,N,-32.10%,113/129,14.2,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A099140,KODEX 차이나H,해외주식_지수,Core Equity Beta,0,N,-2.07%,-13.22%,-19.60%,N,N,-12.07%,69/129,14.1,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A411860,KIWOOM 독일DAX,해외주식_지수,Core Equity Beta,0,N,-5.27%,-13.28%,-18.43%,N,N,-10.02%,70/129,13.8,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A245710,ACE 베트남VN30(합성),해외주식_지수,Core Equity Beta,0,N,-6.16%,-13.60%,-21.51%,N,N,-14.25%,71/129,13.6,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A091160,KODEX 반도체,국내주식_섹터,AI & Semiconductors,0,N,-12.88%,-26.88%,-43.14%,Y,N,-38.43%,116/129,13.5,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A310080,RISE 중국MSCI China(H),해외주식_지수,Core Equity Beta,0,N,-2.89%,-13.79%,-12.79%,N,N,-12.09%,72/129,13.4,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A139240,TIGER 200 철강소재,국내주식_섹터,Core Equity Beta,0,N,-1.97%,-26.91%,-38.05%,Y,N,-25.66%,117/129,13.3,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A139260,TIGER 200 IT,국내주식_섹터,Core Equity Beta,0,N,-13.17%,-27.31%,-41.45%,Y,N,-33.21%,118/129,13.1,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A147970,TIGER 모멘텀,국내주식_섹터,Satellite Equity,0,N,-4.64%,-27.77%,-41.61%,Y,N,-28.10%,119/129,12.8,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A395270,HANARO Fn K-반도체,국내주식_섹터,AI & Semiconductors,0,N,-15.46%,-27.98%,-41.31%,Y,N,-34.84%,120/129,12.6,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A395160,KODEX AI반도체,국내주식_섹터,AI & Semiconductors,8,Y,-15.31%,-28.33%,-41.10%,Y,N,-34.70%,121/129,12.4,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A463680,KODEX 미국S&P500테크놀로지,해외주식_섹터,Core Equity Beta,0,N,-12.66%,-16.27%,-22.46%,N,N,-20.30%,78/129,12.0,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A494670,TIGER 조선TOP10,국내주식_섹터,Korea Cyclical Alpha,0,N,-1.68%,-37.44%,-55.78%,Y,N,-37.99%,124/129,11.7,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A487240,KODEX AI전력핵심설비,국내주식_섹터,AI Power Infrastructure,0,N,-3.14%,-37.50%,-53.49%,Y,N,-36.76%,125/129,11.4,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A315270,TIGER 200커뮤니케이션서비스,국내주식_섹터,Core Equity Beta,0,N,-0.12%,-17.34%,-21.20%,N,N,-17.16%,81/129,11.2,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A449450,PLUS K방산,국내주식_섹터,Korea Cyclical Alpha,3,Y,-1.81%,-39.71%,-53.25%,Y,N,-37.08%,127/129,11.0,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A434730,HANARO 원자력iSelect,국내주식_섹터,AI Power Infrastructure,0,N,-6.16%,-40.01%,-51.29%,Y,N,-40.07%,128/129,10.7,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A139230,TIGER 200 중공업,국내주식_섹터,Korea Cyclical Alpha,0,N,-5.19%,-40.71%,-56.22%,Y,N,-40.76%,129/129,10.5,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A287180,PLUS 미국나스닥테크,해외주식_섹터,Satellite Equity,0,N,-13.54%,-19.97%,-26.20%,N,N,-23.52%,85/129,10.3,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A139220,TIGER 200 건설,국내주식_섹터,Core Equity Beta,0,N,-7.13%,-21.57%,-30.27%,N,N,-23.87%,87/129,9.8,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A371460,TIGER 차이나전기차SOLACTIVE,해외주식_섹터,Satellite Equity,0,N,-2.73%,-22.32%,-42.09%,N,N,-18.20%,88/129,9.6,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A372330,KODEX 차이나항셍테크,해외주식_지수,Core Equity Beta,0,N,-3.11%,-23.85%,-34.20%,N,N,-21.36%,95/129,8.0,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A371160,TIGER 차이나항셍테크,해외주식_지수,Core Equity Beta,0,N,-2.38%,-23.87%,-33.93%,N,N,-21.05%,96/129,7.7,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A381180,TIGER 미국필라델피아반도체나스닥,해외주식_지수,AI & Semiconductors,0,N,-15.52%,-24.00%,-36.25%,N,N,-30.06%,99/129,7.0,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A390390,KODEX 미국반도체,해외주식_섹터,AI & Semiconductors,0,N,-17.43%,-24.14%,-34.72%,N,N,-30.39%,100/129,6.8,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A497570,TIGER 미국필라델피아AI반도체나스닥,해외주식_섹터,AI & Semiconductors,6,Y,-16.86%,-24.43%,-32.58%,N,N,-30.52%,102/129,6.3,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A456600,TIME 글로벌AI인공지능액티브,해외주식_섹터,Satellite Equity,0,N,-14.26%,-26.47%,-35.08%,N,N,-29.44%,114/129,3.5,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A446770,ACE 글로벌반도체TOP4 Plus,해외주식_섹터,AI & Semiconductors,0,N,-18.06%,-26.76%,-36.97%,N,N,-31.55%,115/129,3.3,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A487230,KODEX 미국AI전력핵심인프라,해외주식_섹터,AI Power Infrastructure,4,Y,-15.84%,-31.18%,-48.15%,N,N,-33.65%,122/129,1.6,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A466920,SOL 조선TOP3플러스,국내주식_섹터,Korea Cyclical Alpha,4,Y,-4.28%,-38.36%,-56.80%,N,N,-38.91%,126/129,0.7,Cut,매도/축소 후보,Yahoo Finance chart API
-2026-11-30,A261920,ACE 필리핀MSCI(합성),해외주식_지수,Core Equity Beta,0,N,,,,,,,,,Watch,데이터 확인 필요,Fetch failed: failed to fetch Yahoo chart data for 261920.KS: 261920.KS returned only 1 valid closes
-2026-11-30,A310970,TIGER MSCI Korea TR,국내주식_지수,Core Equity Beta,0,N,,,,,,,,,Watch,데이터 확인 필요,Fetch failed: failed to fetch Yahoo chart data for 310970.KS: 310970.KS returned only 1 valid closes
+2026-12-02,A227540,TIGER 200 헬스케어,국내주식_섹터,Core Equity Beta,0,N,10.37%,0.63%,0.03%,Y,Y,-1.94%,8/129,98.4,Add,매수/확대 후보,Yahoo Finance chart API
+2026-12-02,A453870,TIGER 인도니프티50,해외주식_지수,Core Equity Beta,0,N,9.47%,5.30%,-3.57%,Y,Y,-2.67%,1/129,89.5,Add,매수/확대 후보,Yahoo Finance chart API
+2026-12-02,A200250,KIWOOM 인도Nifty50(합성),해외주식_지수,Core Equity Beta,0,N,8.95%,4.98%,-3.35%,Y,Y,-3.25%,2/129,84.4,Add,매수/확대 후보,Yahoo Finance chart API
+2026-12-02,A453810,KODEX 인도Nifty50,해외주식_지수,Core Equity Beta,0,N,9.43%,4.91%,-3.45%,Y,Y,-3.25%,3/129,84.1,Add,매수/확대 후보,Yahoo Finance chart API
+2026-12-02,A429000,TIGER 미국S&P500배당귀족,해외주식_섹터,Core Equity Beta,0,N,0.37%,1.23%,-0.66%,N,Y,-2.29%,6/129,77.8,Hold,보유 유지,Yahoo Finance chart API
+2026-12-02,A185680,KODEX 미국S&P바이오(합성),해외주식_섹터,Satellite Equity,0,N,4.32%,-4.50%,4.03%,Y,Y,-4.64%,22/129,76.2,Hold,보유 유지,Yahoo Finance chart API
+2026-12-02,A452360,SOL 미국배당다우존스(H),해외주식_섹터,Satellite Equity,0,N,-1.64%,0.99%,7.54%,N,Y,-2.86%,7/129,74.1,Hold,보유 유지,Yahoo Finance chart API
+2026-12-02,A453660,KODEX 미국S&P500경기소비재,해외주식_섹터,Core Equity Beta,0,N,0.88%,-0.52%,-12.65%,Y,Y,-2.10%,9/129,73.6,Hold,보유 유지,Yahoo Finance chart API
+2026-12-02,A453640,KODEX 미국S&P500헬스케어,해외주식_섹터,Core Equity Beta,0,N,-3.32%,2.12%,5.48%,N,Y,-7.14%,5/129,69.7,Hold,보유 유지,Yahoo Finance chart API
+2026-12-02,A195930,TIGER 유로스탁스50(합성 H),해외주식_지수,Core Equity Beta,0,N,1.41%,-4.88%,2.55%,Y,N,-3.96%,24/129,65.2,Hold,보유 유지,Yahoo Finance chart API
+2026-12-02,A463690,KODEX 미국S&P500커뮤니케이션,해외주식_섹터,Core Equity Beta,0,N,9.37%,-5.03%,-16.31%,Y,Y,-6.16%,26/129,64.7,Watch,관찰 후보,Yahoo Finance chart API
+2026-12-02,A182480,TIGER 미국MSCI리츠(합성 H),해외주식_섹터,Satellite Equity,0,N,0.19%,-2.85%,-2.85%,N,Y,-2.17%,17/129,61.2,Watch,관찰 후보,Yahoo Finance chart API
+2026-12-02,A453630,KODEX 미국S&P500필수소비재,해외주식_섹터,Core Equity Beta,0,N,-1.87%,2.39%,-5.25%,N,Y,-4.25%,4/129,59.4,Watch,관찰 후보,Yahoo Finance chart API
+2026-12-02,A445290,KODEX 로봇액티브,국내주식_섹터,Satellite Equity,0,N,13.14%,-9.38%,-37.16%,Y,Y,-12.59%,47/129,54.2,Watch,관찰 후보,Yahoo Finance chart API
+2026-12-02,A195920,TIGER 일본TOPIX(합성 H),해외주식_지수,Core Equity Beta,0,N,0.38%,-5.14%,-0.59%,Y,N,-5.67%,27/129,54.0,Watch,관찰 후보,Yahoo Finance chart API
+2026-12-02,A460660,RISE 미국S&P배당킹,해외주식_섹터,Satellite Equity,0,N,-0.21%,-0.96%,-0.88%,N,Y,-2.70%,10/129,48.9,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A463640,KODEX 미국S&P500유틸리티,해외주식_섹터,AI Power Infrastructure,0,N,-1.54%,-1.22%,-13.10%,N,Y,-1.98%,11/129,48.7,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A446720,SOL 미국배당다우존스,해외주식_섹터,Satellite Equity,0,N,-2.55%,-1.88%,-4.67%,N,Y,-3.72%,12/129,43.5,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A402970,ACE 미국배당다우존스,해외주식_섹터,Satellite Equity,0,N,-2.49%,-1.89%,-4.77%,N,Y,-3.95%,13/129,43.3,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A493420,SOL 미국배당다우존스TR,해외주식_섹터,Satellite Equity,0,N,-2.86%,-1.95%,-4.74%,N,Y,-3.72%,14/129,43.1,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A379790,RISE 유로스탁스50(H),해외주식_지수,Core Equity Beta,0,N,0.24%,-5.79%,-1.20%,N,N,-6.48%,29/129,43.0,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A458730,TIGER 미국배당다우존스,해외주식_섹터,Satellite Equity,0,N,-2.76%,-1.95%,-4.76%,N,Y,-4.02%,15/129,42.8,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A352560,KODEX 미국부동산리츠(H),해외주식_섹터,Satellite Equity,0,N,-0.67%,-2.62%,-3.76%,N,Y,-4.19%,16/129,42.6,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A449180,KODEX 미국S&P500(H),해외주식_지수,Core Equity Beta,0,N,-1.91%,-4.28%,-3.27%,Y,N,-5.95%,19/129,41.9,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A139270,TIGER 200 금융,국내주식_섹터,Core Equity Beta,0,N,1.56%,-12.53%,-9.70%,Y,N,-15.38%,62/129,40.2,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A192090,TIGER 차이나CSI300,해외주식_지수,Core Equity Beta,0,N,0.80%,-12.87%,-25.28%,Y,N,-13.02%,64/129,39.7,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A139290,TIGER 200 경기소비재,국내주식_섹터,Core Equity Beta,0,N,3.75%,-13.37%,-37.09%,Y,N,-12.04%,66/129,39.3,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A227560,TIGER 200 생활소비재,국내주식_섹터,Core Equity Beta,0,N,0.51%,-13.43%,-8.03%,Y,N,-8.67%,68/129,38.8,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A168580,ACE 중국본토CSI300,해외주식_지수,Core Equity Beta,0,N,0.32%,-13.72%,-24.82%,Y,N,-13.42%,69/129,38.6,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A283580,KODEX 차이나CSI300,해외주식_지수,Core Equity Beta,0,N,1.08%,-13.89%,-25.24%,Y,N,-13.63%,71/129,38.1,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A200030,KODEX 미국S&P500산업재(합성),해외주식_섹터,Korea Cyclical Alpha,0,N,-1.24%,-7.29%,-14.52%,Y,N,-5.13%,35/129,38.1,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A280930,KODEX 미국러셀2000(H),해외주식_지수,Core Equity Beta,0,N,-1.77%,-7.70%,-6.95%,Y,N,-7.59%,37/129,37.7,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A232080,TIGER 코스닥150,국내주식_지수,Core Equity Beta,0,N,5.46%,-14.98%,-34.64%,Y,N,-22.81%,75/129,37.2,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A229200,KODEX 코스닥150,국내주식_지수,Core Equity Beta,0,N,5.57%,-15.00%,-34.78%,Y,N,-22.93%,76/129,36.9,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A218420,KODEX 미국S&P500에너지(합성),해외주식_섹터,Core Equity Beta,0,N,-7.19%,-2.98%,-0.31%,Y,N,-10.21%,18/129,36.5,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A256440,ACE 인도네시아MSCI(합성),해외주식_지수,Core Equity Beta,0,N,13.12%,-16.93%,-24.49%,Y,N,-15.27%,80/129,36.0,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A414780,TIGER 차이나과창판STAR50(합성),해외주식_지수,Core Equity Beta,0,N,19.65%,-17.94%,-28.39%,Y,N,-18.35%,82/129,35.5,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A462010,TIGER 2차전지소재Fn,국내주식_섹터,Satellite Equity,0,N,4.31%,-19.16%,-41.84%,Y,N,-20.90%,84/129,35.0,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A227550,TIGER 200 산업재,국내주식_섹터,Korea Cyclical Alpha,0,N,0.70%,-19.97%,-31.67%,Y,N,-20.32%,89/129,33.9,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A448300,TIGER 미국나스닥100TR(H),해외주식_지수,Core Equity Beta,0,N,-2.61%,-7.84%,-10.75%,Y,N,-12.91%,39/129,31.6,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A238720,ACE 일본Nikkei225(H),해외주식_지수,Core Equity Beta,0,N,-2.70%,-7.96%,-8.21%,Y,N,-14.51%,40/129,31.4,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A488500,TIGER 미국S&P500동일가중,해외주식_지수,Core Equity Beta,0,N,-1.86%,-4.33%,-7.74%,N,N,-3.65%,20/129,31.1,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A448290,TIGER 미국S&P500TR(H),해외주식_지수,Core Equity Beta,0,N,-2.10%,-4.49%,-3.54%,N,N,-6.02%,21/129,30.9,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A304940,KODEX 미국나스닥100선물(H),해외주식_지수,Core Equity Beta,0,N,-2.80%,-8.08%,-10.96%,Y,N,-12.87%,42/129,30.9,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A219480,KODEX 미국S&P500선물(H),해외주식_지수,Core Equity Beta,0,N,-2.19%,-4.55%,-3.38%,N,N,-5.98%,23/129,30.4,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A457480,ACE 테슬라밸류체인액티브,해외주식_섹터,Satellite Equity,0,N,-2.21%,-9.05%,-33.07%,Y,N,-10.73%,45/129,30.2,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A143850,TIGER 미국S&P500선물(H),해외주식_지수,Core Equity Beta,0,N,-2.37%,-4.92%,-4.21%,N,N,-6.14%,25/129,30.0,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A091170,KODEX 은행,국내주식_섹터,Satellite Equity,0,N,2.98%,-12.37%,-1.21%,N,N,-16.58%,61/129,29.9,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A101280,KODEX 일본TOPIX100,해외주식_지수,Core Equity Beta,0,N,-3.40%,-9.50%,-12.53%,Y,N,-10.58%,48/129,29.5,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A453650,KODEX 미국S&P500금융,해외주식_섹터,Core Equity Beta,0,N,-2.27%,-5.62%,-2.60%,N,N,-5.64%,28/129,29.3,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A189400,PLUS 글로벌MSCI(합성 H),해외주식_지수,Core Equity Beta,0,N,-3.04%,-6.99%,-6.01%,N,N,-7.54%,30/129,28.8,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A195970,PLUS 선진국MSCI(합성 H),해외주식_지수,Core Equity Beta,0,N,-2.73%,-7.02%,-4.31%,N,N,-7.47%,31/129,28.6,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A466940,TIGER 은행고배당플러스TOP10,국내주식_섹터,Satellite Equity,0,N,1.38%,-13.41%,-4.82%,N,N,-17.17%,67/129,28.5,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A360200,ACE 미국S&P500,해외주식_지수,Core Equity Beta,0,N,-2.99%,-7.12%,-14.28%,N,N,-7.92%,32/129,28.3,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A360750,TIGER 미국S&P500,해외주식_지수,Core Equity Beta,13,Y,-3.00%,-7.16%,-14.28%,N,N,-7.90%,33/129,28.1,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A379780,RISE 미국S&P500,해외주식_지수,Core Equity Beta,0,N,-3.09%,-7.24%,-14.36%,N,N,-7.97%,34/129,27.9,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A241180,TIGER 일본니케이225,해외주식_지수,Core Equity Beta,0,N,-5.03%,-11.06%,-19.94%,Y,N,-16.60%,57/129,27.4,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A195980,PLUS 신흥국MSCI(합성 H),해외주식_지수,Core Equity Beta,0,N,-1.60%,-11.44%,-12.69%,Y,N,-13.83%,58/129,27.1,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A245340,TIGER 미국다우존스30,해외주식_지수,Core Equity Beta,0,N,-2.55%,-7.72%,-11.29%,N,N,-6.92%,38/129,26.9,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A147970,TIGER 모멘텀,국내주식_섹터,Satellite Equity,0,N,0.62%,-24.84%,-41.74%,Y,N,-25.42%,119/129,26.8,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A487240,KODEX AI전력핵심설비,국내주식_섹터,AI Power Infrastructure,0,N,7.54%,-26.73%,-42.89%,Y,N,-28.26%,123/129,25.9,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A463250,TIGER K방산&우주,국내주식_섹터,Korea Cyclical Alpha,0,N,2.71%,-30.56%,-44.66%,Y,N,-31.27%,124/129,25.7,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A315270,TIGER 200커뮤니케이션서비스,국내주식_섹터,Core Equity Beta,0,N,0.39%,-17.86%,-24.20%,N,N,-17.28%,81/129,25.2,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A161510,PLUS 고배당주,국내주식_섹터,Satellite Equity,0,N,-2.07%,-14.82%,-18.55%,Y,N,-15.84%,74/129,23.4,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A287180,PLUS 미국나스닥테크,해외주식_섹터,Satellite Equity,0,N,-5.40%,-15.76%,-23.14%,Y,N,-20.13%,78/129,22.5,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A139220,TIGER 200 건설,국내주식_섹터,Core Equity Beta,0,N,-4.81%,-16.82%,-29.63%,Y,N,-22.08%,79/129,22.2,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A379800,KODEX 미국S&P500,해외주식_지수,Core Equity Beta,0,N,-2.98%,-7.41%,-14.75%,N,N,-8.12%,36/129,21.8,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A305720,KODEX 2차전지산업,국내주식_섹터,Satellite Equity,0,N,-1.76%,-18.90%,-38.01%,Y,N,-21.33%,83/129,21.3,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A487230,KODEX 미국AI전력핵심인프라,해외주식_섹터,AI Power Infrastructure,4,Y,-4.81%,-19.37%,-42.28%,Y,N,-27.54%,85/129,20.8,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A251350,KODEX 선진국MSCI World,해외주식_지수,Core Equity Beta,0,N,-3.45%,-7.96%,-14.81%,N,N,-8.46%,41/129,20.6,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A102780,KODEX 삼성그룹,국내주식_섹터,Satellite Equity,0,N,-6.46%,-19.65%,-34.56%,Y,N,-20.88%,87/129,20.3,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A250730,RISE 차이나HSCEI(H),해외주식_지수,Core Equity Beta,0,N,-3.97%,-8.34%,-8.02%,N,N,-9.62%,43/129,20.2,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A455850,SOL AI반도체소부장,국내주식_섹터,AI & Semiconductors,0,N,-2.22%,-19.74%,-32.06%,Y,N,-38.70%,88/129,20.1,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A291130,ACE 멕시코MSCI(합성),해외주식_지수,Core Equity Beta,0,N,-5.03%,-8.50%,-18.57%,N,N,-8.06%,44/129,19.9,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A305540,TIGER 2차전지테마,국내주식_섹터,Satellite Equity,0,N,-3.59%,-20.05%,-37.18%,Y,N,-22.93%,90/129,19.6,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A499150,SOL 미국S&P500엔화노출(H),해외주식_지수,Core Equity Beta,0,N,-5.31%,-9.33%,-16.15%,N,N,-10.66%,46/129,19.5,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A328370,PLUS 코스피TR,국내주식_지수,Core Equity Beta,0,N,-4.62%,-20.34%,-36.02%,Y,N,-23.49%,91/129,19.4,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A226490,KODEX 코스피,국내주식_지수,Core Equity Beta,0,N,-4.67%,-20.79%,-36.25%,Y,N,-23.68%,92/129,19.2,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A465580,ACE 미국빅테크TOP7 Plus,해외주식_섹터,Satellite Equity,0,N,-2.15%,-9.87%,-17.64%,N,N,-12.45%,49/129,18.8,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A325010,KODEX 성장주,국내주식_섹터,Satellite Equity,0,N,-3.40%,-20.93%,-37.78%,Y,N,-24.69%,94/129,18.7,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A277630,TIGER 코스피,국내주식_지수,Core Equity Beta,0,N,-5.21%,-21.07%,-36.44%,Y,N,-24.04%,95/129,18.5,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A174350,TIGER 로우볼,국내주식_섹터,Satellite Equity,0,N,-3.65%,-10.08%,-4.65%,N,N,-10.01%,50/129,18.5,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A367380,ACE 미국나스닥100,해외주식_지수,Core Equity Beta,0,N,-3.46%,-10.30%,-20.74%,N,N,-13.76%,51/129,18.3,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A302450,RISE 코스피,국내주식_지수,Core Equity Beta,0,N,-5.42%,-21.22%,-36.49%,Y,N,-24.07%,96/129,18.2,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A133690,TIGER 미국나스닥100,해외주식_지수,AI & Semiconductors,12,Y,-3.54%,-10.38%,-20.76%,N,N,-13.81%,52/129,18.0,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A156080,KODEX MSCI Korea,국내주식_지수,Core Equity Beta,0,N,-5.64%,-21.25%,-37.25%,Y,N,-26.22%,97/129,18.0,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A379810,KODEX 미국나스닥100,해외주식_지수,Core Equity Beta,0,N,-3.49%,-10.45%,-20.98%,N,N,-13.87%,53/129,17.8,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A494410,PLUS 미국S&P500성장주,해외주식_섹터,Core Equity Beta,0,N,-4.68%,-10.62%,-18.76%,N,N,-13.53%,54/129,17.6,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A139250,TIGER 200 에너지화학,국내주식_섹터,Core Equity Beta,0,N,-2.08%,-21.28%,-30.84%,Y,N,-25.94%,99/129,17.5,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A245350,TIGER 유로스탁스배당30,해외주식_섹터,Satellite Equity,0,N,-1.24%,-10.64%,-12.46%,N,N,-10.02%,55/129,17.3,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A278530,KODEX 200TR,국내주식_지수,Core Equity Beta,0,N,-5.69%,-21.46%,-36.96%,Y,N,-25.31%,100/129,17.3,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A381170,TIGER 미국테크TOP10 INDXX,해외주식_섹터,Satellite Equity,0,N,-3.59%,-10.73%,-21.97%,N,N,-14.39%,56/129,17.1,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A295040,SOL 200TR,국내주식_지수,Core Equity Beta,0,N,-5.75%,-21.48%,-37.34%,Y,N,-25.28%,101/129,17.1,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A361580,RISE 200TR,국내주식_지수,Core Equity Beta,0,N,-5.74%,-21.51%,-37.33%,Y,N,-25.37%,102/129,16.8,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A294400,KIWOOM 200TR,국내주식_지수,Core Equity Beta,0,N,-5.67%,-21.54%,-37.15%,Y,N,-25.37%,103/129,16.6,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A411860,KIWOOM 독일DAX,해외주식_지수,Core Equity Beta,0,N,-4.79%,-12.13%,-18.05%,N,N,-9.93%,59/129,16.4,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A069500,KODEX 200,국내주식_지수,Core Equity Beta,10,Y,-5.61%,-21.66%,-37.46%,Y,N,-25.48%,104/129,16.4,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A227570,TIGER 우량가치,국내주식_섹터,Satellite Equity,0,N,-4.15%,-12.13%,-15.69%,N,N,-13.29%,60/129,16.2,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A148020,RISE 200,국내주식_지수,Core Equity Beta,0,N,-5.75%,-22.01%,-38.01%,Y,N,-25.83%,106/129,15.9,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A152100,PLUS 200,국내주식_지수,Core Equity Beta,0,N,-5.54%,-22.04%,-37.81%,Y,N,-25.77%,107/129,15.7,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A105010,TIGER 라틴35,해외주식_지수,Core Equity Beta,0,N,-5.93%,-12.78%,-23.11%,N,N,-20.27%,63/129,15.5,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A102110,TIGER 200,국내주식_지수,Core Equity Beta,0,N,-5.72%,-22.08%,-37.72%,Y,N,-25.85%,108/129,15.4,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A315930,KODEX Top5PlusTR,국내주식_섹터,Satellite Equity,0,N,-4.32%,-22.08%,-37.78%,Y,N,-24.02%,109/129,15.2,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A245360,TIGER 차이나HSCEI,해외주식_지수,Core Equity Beta,0,N,-4.76%,-13.24%,-20.46%,N,N,-13.10%,65/129,15.0,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A278540,KODEX MSCI Korea TR,국내주식_지수,Core Equity Beta,0,N,-5.98%,-22.21%,-37.57%,Y,N,-26.06%,110/129,15.0,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A091180,KODEX 자동차,국내주식_섹터,Satellite Equity,0,N,-0.34%,-22.23%,-46.41%,Y,N,-20.26%,111/129,14.7,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A091160,KODEX 반도체,국내주식_섹터,AI & Semiconductors,0,N,-6.25%,-22.63%,-40.08%,Y,N,-36.14%,112/129,14.5,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A395160,KODEX AI반도체,국내주식_섹터,AI & Semiconductors,8,Y,-7.40%,-22.93%,-44.07%,Y,N,-30.53%,113/129,14.2,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A395270,HANARO Fn K-반도체,국내주식_섹터,AI & Semiconductors,0,N,-7.46%,-22.97%,-43.57%,Y,N,-31.17%,114/129,14.0,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A310080,RISE 중국MSCI China(H),해외주식_지수,Core Equity Beta,0,N,-5.18%,-13.89%,-14.07%,N,N,-13.80%,70/129,13.8,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A363580,KODEX 200IT TR,국내주식_섹터,Core Equity Beta,0,N,-6.62%,-23.14%,-43.71%,Y,N,-29.37%,115/129,13.8,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A139260,TIGER 200 IT,국내주식_섹터,Core Equity Beta,0,N,-5.67%,-23.47%,-44.38%,Y,N,-29.75%,116/129,13.5,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A245710,ACE 베트남VN30(합성),해외주식_지수,Core Equity Beta,0,N,-4.97%,-13.93%,-21.70%,N,N,-14.46%,72/129,13.4,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A099140,KODEX 차이나H,해외주식_지수,Core Equity Beta,0,N,-4.85%,-13.95%,-21.27%,N,N,-13.49%,73/129,13.1,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A463680,KODEX 미국S&P500테크놀로지,해외주식_섹터,Core Equity Beta,0,N,-7.25%,-15.12%,-22.99%,N,N,-19.75%,77/129,12.2,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A434730,HANARO 원자력iSelect,국내주식_섹터,AI Power Infrastructure,0,N,-0.62%,-32.52%,-45.87%,Y,N,-35.73%,125/129,11.4,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A494670,TIGER 조선TOP10,국내주식_섹터,Korea Cyclical Alpha,0,N,-4.67%,-33.38%,-50.97%,Y,N,-35.73%,126/129,11.2,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A466920,SOL 조선TOP3플러스,국내주식_섹터,Korea Cyclical Alpha,4,Y,-6.44%,-34.07%,-51.22%,Y,N,-35.97%,127/129,11.0,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A449450,PLUS K방산,국내주식_섹터,Korea Cyclical Alpha,3,Y,-1.07%,-34.45%,-48.58%,Y,N,-34.40%,128/129,10.7,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A139230,TIGER 200 중공업,국내주식_섹터,Korea Cyclical Alpha,0,N,-2.80%,-35.85%,-52.38%,Y,N,-37.48%,129/129,10.5,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A381180,TIGER 미국필라델피아반도체나스닥,해외주식_지수,AI & Semiconductors,0,N,-8.24%,-19.56%,-34.88%,N,N,-28.44%,86/129,10.1,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A390390,KODEX 미국반도체,해외주식_섹터,AI & Semiconductors,0,N,-11.28%,-20.83%,-33.81%,N,N,-29.17%,93/129,8.4,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A497570,TIGER 미국필라델피아AI반도체나스닥,해외주식_섹터,AI & Semiconductors,6,Y,-10.58%,-21.28%,-32.67%,N,N,-29.48%,98/129,7.3,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A371460,TIGER 차이나전기차SOLACTIVE,해외주식_섹터,Satellite Equity,0,N,-7.45%,-21.80%,-42.41%,N,N,-19.08%,105/129,5.6,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A446770,ACE 글로벌반도체TOP4 Plus,해외주식_섹터,AI & Semiconductors,0,N,-13.42%,-24.07%,-38.01%,N,N,-30.87%,117/129,2.8,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A456600,TIME 글로벌AI인공지능액티브,해외주식_섹터,Satellite Equity,0,N,-8.03%,-24.45%,-37.75%,N,N,-28.52%,118/129,2.6,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A371160,TIGER 차이나항셍테크,해외주식_지수,Core Equity Beta,0,N,-8.70%,-25.51%,-36.58%,N,N,-23.80%,120/129,2.1,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A372330,KODEX 차이나항셍테크,해외주식_지수,Core Equity Beta,0,N,-8.92%,-26.01%,-36.86%,N,N,-24.09%,121/129,1.9,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A139240,TIGER 200 철강소재,국내주식_섹터,Core Equity Beta,0,N,-5.49%,-26.30%,-36.50%,N,N,-26.75%,122/129,1.6,Cut,매도/축소 후보,Yahoo Finance chart API
+2026-12-02,A261920,ACE 필리핀MSCI(합성),해외주식_지수,Core Equity Beta,0,N,,,,,,,,,Watch,데이터 확인 필요,Fetch failed: failed to fetch Yahoo chart data for 261920.KS: 261920.KS returned only 1 valid closes
+2026-12-02,A310970,TIGER MSCI Korea TR,국내주식_지수,Core Equity Beta,0,N,,,,,,,,,Watch,데이터 확인 필요,Fetch failed: failed to fetch Yahoo chart data for 310970.KS: 310970.KS returned only 1 valid closes
